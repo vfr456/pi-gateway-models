@@ -1,0 +1,36 @@
+{
+  "name": "pi-gateway-models",
+  "version": "0.1.0",
+  "description": "Zero-config model discovery for OpenAI-compatible gateways in Pi, with metadata borrowed from Pi's built-in catalog",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "models",
+    "gateway",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vfr456/pi-gateway-models.git"
+  },
+  "homepage": "https://github.com/vfr456/pi-gateway-models#readme",
+  "bugs": "https://github.com/vfr456/pi-gateway-models/issues",
+  "files": [
+    "extensions",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/gateway-models.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
