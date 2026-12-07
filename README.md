@@ -8,11 +8,19 @@ Declare a gateway in `models.json` without a `models` array, and this extension 
 
 ## Install
 
+From npm:
+
 ```bash
-pi install git:github.com/vfr456/pi-gateway-models@v0.1.0
+pi install npm:pi-gateway-models
 ```
 
-To track the latest `main` instead of a pinned release, omit `@v0.1.0`.
+Or from git:
+
+```bash
+pi install git:github.com/vfr456/pi-gateway-models
+```
+
+Append a version to pin a release, e.g. `npm:pi-gateway-models@0.1.1` or `git:github.com/vfr456/pi-gateway-models@v0.1.1`.
 
 ## Usage
 

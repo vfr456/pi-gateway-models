@@ -8,11 +8,19 @@
 
 ## 安装
 
+从 npm 安装：
+
 ```bash
-pi install git:github.com/vfr456/pi-gateway-models@v0.1.0
+pi install npm:pi-gateway-models
 ```
 
-如果想跟随最新的 `main` 分支，而不是固定版本，去掉 `@v0.1.0` 即可。
+或从 git 安装：
+
+```bash
+pi install git:github.com/vfr456/pi-gateway-models
+```
+
+需要固定版本时在后面加上版本号，例如 `npm:pi-gateway-models@0.1.1` 或 `git:github.com/vfr456/pi-gateway-models@v0.1.1`。
 
 ## 使用
 

@@ -1,6 +1,6 @@
 {
   "name": "pi-gateway-models",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-config model discovery for OpenAI-compatible gateways in Pi, with metadata borrowed from Pi's built-in catalog",
   "type": "module",
   "keywords": [
